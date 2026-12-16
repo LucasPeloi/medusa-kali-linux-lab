@@ -43,18 +43,23 @@ Neste laboratório foram executadas as seguintes atividades:
 ## 📚 Índice
 
 - [Objetivos](#objetivos)
-- [Ambiente do Laboratório](#ambiente-do-laboratório)
+- [Ambiente do Laboratório](#ambiente-do-laboratorio)
 - [Ferramentas Utilizadas](#ferramentas-utilizadas)
 - [Topologia](#topologia)
 - [Teste de Conectividade](#teste-de-conectividade)
-- [Enumeração de Serviços](#enumeração-de-serviços)
+- [Enumeração de Serviços](#enumeracao-de-servicos)
 - [Ataque FTP](#ataque-ftp)
-- [Ataque ao Formulário Web (DVWA)](#ataque-ao-formulário-web-dvwa)
-- [Enumeração SMB](#enumeração-smb)
+- [Ataque ao Formulário Web (DVWA)](#ataque-dvwa)
+- [Enumeração SMB](#enumeracao-smb)
 - [Password Spraying](#password-spraying)
-- [Medidas de Mitigação](#medidas-de-mitigação)
-- [Lições Aprendidas](#lições-aprendidas)
+- [Resultados Obtidos](#resultados-obtidos)
+- [Medidas de Mitigação](#medidas-de-mitigacao)
+- [Lições Aprendidas](#licoes-aprendidas)
+- [Competências Demonstradas](#competencias-demonstradas)
 - [Aviso Legal](#aviso-legal)
+- [Estrutura do Projeto](#estrutura-do-projeto)
+- [Sobre o Autor](#sobre-o-autor)
+- [Referências](#referencias)
 
 ---
 
