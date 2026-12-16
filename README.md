@@ -12,21 +12,49 @@ O laboratório foi montado utilizando **Kali Linux**, **Metasploitable 2**, **DV
 
 ---
 
-# 📚 Índice
+## 📖 Sobre o Projeto
 
-- Objetivos
-- Ambiente do Laboratório
-- Ferramentas Utilizadas
-- Topologia
-- Teste de Conectividade
-- Enumeração de Serviços
-- Ataque FTP
-- Ataque ao Formulário Web (DVWA)
-- Enumeração SMB
-- Password Spraying
-- Medidas de Mitigação
-- Lições Aprendidas
-- Aviso Legal
+Este repositório documenta um laboratório prático de Segurança da Informação desenvolvido para demonstrar técnicas de auditoria de autenticação em um ambiente controlado.
+
+Durante o laboratório foram realizados ataques simulados utilizando a ferramenta Medusa contra serviços FTP, aplicações Web (DVWA) e SMB, sempre em máquinas propositalmente vulneráveis e destinadas ao aprendizado.
+
+Além da execução dos testes, o projeto apresenta a metodologia utilizada, evidências das etapas executadas e recomendações de mitigação para reduzir os riscos desse tipo de ataque.
+
+---
+
+## 📌 Resumo
+
+Neste laboratório foram executadas as seguintes atividades:
+
+| Etapa | Status |
+|--------|--------|
+| Configuração do laboratório | ✅ |
+| Teste de conectividade | ✅ |
+| Enumeração com Nmap | ✅ |
+| Ataque FTP | ✅ |
+| Ataque HTTP (DVWA) | ✅ |
+| Enumeração SMB | ✅ |
+| Password Spraying | ✅ |
+| Validação dos acessos | ✅ |
+| Documentação técnica | ✅ |
+
+---
+
+## 📚 Índice
+
+- [Objetivos](#objetivos)
+- [Ambiente do Laboratório](#ambiente-do-laboratório)
+- [Ferramentas Utilizadas](#ferramentas-utilizadas)
+- [Topologia](#topologia)
+- [Teste de Conectividade](#teste-de-conectividade)
+- [Enumeração de Serviços](#enumeração-de-serviços)
+- [Ataque FTP](#ataque-ftp)
+- [Ataque ao Formulário Web (DVWA)](#ataque-ao-formulário-web-dvwa)
+- [Enumeração SMB](#enumeração-smb)
+- [Password Spraying](#password-spraying)
+- [Medidas de Mitigação](#medidas-de-mitigação)
+- [Lições Aprendidas](#lições-aprendidas)
+- [Aviso Legal](#aviso-legal)
 
 ---
 
@@ -46,10 +74,10 @@ Este laboratório teve como objetivo:
 
 # 🖥️ Ambiente do Laboratório
 
-| Máquina | Sistema Operacional | Função |
-|----------|--------------------|--------|
-| Kali Linux | Kali Linux | Máquina atacante |
-| Metasploitable 2 | Ubuntu Linux | Máquina vulnerável |
+| Máquina | Sistema Operacional | IP | Função |
+|----------|--------------------|----|--------|
+| Kali Linux | Kali Linux | 192.168.56.xxx | Máquina Atacante |
+| Metasploitable 2 | Ubuntu Linux | 192.168.56.101 | Máquina Vulnerável |
 
 Rede utilizada:
 
@@ -59,30 +87,32 @@ Rede utilizada:
 
 # 🛠️ Ferramentas Utilizadas
 
-- Kali Linux
-- Medusa
-- Nmap
-- Enum4linux
-- FTP
-- SMB
-- SMBClient
-- DVWA
-- VirtualBox
+| Ferramenta | Finalidade |
+|------------|------------|
+| Kali Linux | Sistema operacional da máquina atacante |
+| Medusa | Ataques de autenticação (Brute Force e Password Spraying) |
+| Nmap | Enumeração de portas e serviços |
+| Enum4linux | Enumeração de usuários e compartilhamentos SMB |
+| FTP | Serviço utilizado nos testes de autenticação |
+| DVWA | Aplicação web vulnerável para testes |
+| SMBClient | Validação das credenciais SMB encontradas |
+| VirtualBox | Virtualização do ambiente de laboratório |
 
 ---
 
 # 🌐 Topologia
 
 ```
-                Host-Only Network
+                    Host-Only Network
 
-        +----------------------------+
-        |                            |
-        |                            |
-+------------------+       +----------------------+
-| Kali Linux       |       | Metasploitable 2     |
-| Máquina Atacante |------>| Máquina Vulnerável   |
-+------------------+       +----------------------+
+┌──────────────────────┐          ┌──────────────────────────┐
+│      Kali Linux      │──────────│     Metasploitable 2     │
+│   Máquina Atacante   │          │    Máquina Vulnerável    │
+│                      │          │                          │
+│ Medusa               │          │ FTP                      │
+│ Nmap                 │          │ DVWA                     │
+│ Enum4linux           │          │ SMB                      │
+└──────────────────────┘          └──────────────────────────┘
 ```
 
 ---
@@ -245,6 +275,16 @@ O acesso foi validado com sucesso.
 
 ---
 
+# 📊 Resultados Obtidos
+
+| Serviço | Técnica | Resultado |
+|----------|---------|-----------|
+| FTP | Brute Force | ✅ Credenciais válidas encontradas |
+| HTTP (DVWA) | Brute Force em formulário Web | ✅ Credenciais válidas encontradas |
+| SMB | Password Spraying | ✅ Credenciais válidas encontradas |
+
+---
+
 # 🛡️ Medidas de Mitigação
 
 As seguintes medidas ajudam a reduzir significativamente os riscos de ataques de autenticação:
@@ -278,6 +318,23 @@ Além da execução prática dos ataques, o laboratório reforçou a importânci
 
 ---
 
+# 💼 Competências Demonstradas
+
+Durante este projeto foram praticadas as seguintes habilidades:
+
+- Configuração de laboratório em VirtualBox;
+- Reconhecimento de serviços utilizando Nmap;
+- Enumeração de usuários com Enum4linux;
+- Construção de Wordlists;
+- Ataques de autenticação utilizando Medusa;
+- Password Spraying;
+- Validação de credenciais obtidas;
+- Documentação técnica em Markdown;
+- Identificação de vulnerabilidades;
+- Recomendações de mitigação.
+
+---
+
 # ⚠️ Aviso Legal
 
 Este projeto foi desenvolvido exclusivamente para fins educacionais em um ambiente controlado utilizando máquinas propositalmente vulneráveis.
@@ -286,8 +343,36 @@ Nenhum teste foi realizado contra sistemas de terceiros ou sem autorização.
 
 ---
 
-# 👨‍💻 Autor
+# 📁 Estrutura do Projeto
+
+```text
+medusa-security-lab
+│
+├── README.md
+├── LICENSE
+├── docs
+├── images
+└── wordlists
+```
+
+---
+# 👨‍💻 Sobre o Autor
 
 **Lucas Peloi**
 
+Estudante de Engenharia de Software com foco em Segurança da Informação e interesse em Blue Team, SOC e Cloud Security.
+
+- GitHub: https://github.com/LucasPeloi
+- LinkedIn: (adicione quando estiver atualizado)
+
 Projeto desenvolvido durante a Formação em Cybersecurity da Digital Innovation One (DIO).
+
+---
+
+# 📚 Referências
+
+- Kali Linux – https://www.kali.org/
+- Medusa – http://foofus.net/jmk/medusa/medusa.html
+- Nmap – https://nmap.org/
+- DVWA – https://github.com/digininja/DVWA
+- Digital Innovation One – https://www.dio.me/
