@@ -58,7 +58,7 @@ Neste laboratório foram executadas as seguintes atividades:
 
 ---
 
-# 🎯 Objetivos
+<h1 id="objetivos">🎯 Objetivos</h1>
 
 Este laboratório teve como objetivo:
 
@@ -72,7 +72,7 @@ Este laboratório teve como objetivo:
 
 ---
 
-# 🖥️ Ambiente do Laboratório
+<h1 id="ambiente-do-laboratorio">🖥️ Ambiente do Laboratório</h1>
 
 | Máquina | Sistema Operacional | IP | Função |
 |----------|--------------------|----|--------|
@@ -85,7 +85,7 @@ Rede utilizada:
 
 ---
 
-# 🛠️ Ferramentas Utilizadas
+<h1 id="ferramentas-utilizadas">🛠️ Ferramentas Utilizadas</h1>
 
 | Ferramenta | Finalidade |
 |------------|------------|
@@ -100,7 +100,7 @@ Rede utilizada:
 
 ---
 
-# 🌐 Topologia
+<h1 id="topologia">🌐 Topologia</h1>
 
 ```
                     Host-Only Network
@@ -117,7 +117,7 @@ Rede utilizada:
 
 ---
 
-# 📡 Teste de Conectividade
+<h1 id="teste-de-conectividade">📡 Teste de Conectividade</h1>
 
 Antes de iniciar os testes foi realizada a verificação da comunicação entre as máquinas utilizando o protocolo ICMP.
 
@@ -135,7 +135,7 @@ A comunicação foi estabelecida com sucesso, confirmando que ambas as máquinas
 
 ---
 
-# 🔎 Enumeração de Serviços
+<h1 id="enumeracao-de-servicos">🔎 Enumeração de Serviços</h1>
 
 Após confirmar a conectividade, foi realizado um reconhecimento inicial utilizando o Nmap.
 
@@ -163,7 +163,7 @@ A enumeração permitiu identificar os serviços que seriam utilizados durante o
 
 ---
 
-# 📁 Ataque FTP
+<h1 id="ataque-ftp">📁 Ataque FTP</h1>
 
 ## Teste Manual
 
@@ -209,7 +209,7 @@ O acesso foi realizado com sucesso.
 
 ---
 
-# 🌐 Ataque ao Formulário Web (DVWA)
+<h1 id="ataque-dvwa">🌐 Ataque ao Formulário Web (DVWA)</h1>
 
 Inicialmente foi realizada a inspeção da requisição HTTP do formulário de login utilizando as ferramentas do navegador.
 
@@ -235,7 +235,7 @@ O ambiente vulnerável apresentou múltiplas credenciais válidas, demonstrando 
 
 ---
 
-# 🖥️ Enumeração SMB
+<h1 id="enumeracao-smb">🖥️ Enumeração SMB</h1>
 
 Antes do Password Spraying foi realizada a enumeração de usuários utilizando o Enum4linux.
 
@@ -251,7 +251,7 @@ A enumeração permitiu identificar diversas contas existentes no sistema, que p
 
 ---
 
-# 🔐 Password Spraying
+<h1 id="password-spraying">🔐 Password Spraying</h1>
 
 Foram criadas novas listas específicas para o ataque.
 
@@ -275,7 +275,7 @@ O acesso foi validado com sucesso.
 
 ---
 
-# 📊 Resultados Obtidos
+<h1 id="resultados-obtidos">📊 Resultados Obtidos</h1>
 
 | Serviço | Técnica | Resultado |
 |----------|---------|-----------|
@@ -285,7 +285,7 @@ O acesso foi validado com sucesso.
 
 ---
 
-# 🛡️ Medidas de Mitigação
+<h1 id="medidas-de-mitigacao">🛡️ Medidas de Mitigação</h1>
 
 As seguintes medidas ajudam a reduzir significativamente os riscos de ataques de autenticação:
 
@@ -302,7 +302,7 @@ As seguintes medidas ajudam a reduzir significativamente os riscos de ataques de
 
 ---
 
-# 📖 Lições Aprendidas
+<h1 id="licoes-aprendidas">📖 Lições Aprendidas</h1>
 
 Durante este laboratório foi possível compreender:
 
@@ -318,7 +318,7 @@ Além da execução prática dos ataques, o laboratório reforçou a importânci
 
 ---
 
-# 💼 Competências Demonstradas
+<h1 id="competencias-demonstradas">💼 Competências Demonstradas</h1>
 
 Durante este projeto foram praticadas as seguintes habilidades:
 
@@ -335,7 +335,7 @@ Durante este projeto foram praticadas as seguintes habilidades:
 
 ---
 
-# ⚠️ Aviso Legal
+<h1 id="aviso-legal">⚠️ Aviso Legal</h1>
 
 Este projeto foi desenvolvido exclusivamente para fins educacionais em um ambiente controlado utilizando máquinas propositalmente vulneráveis.
 
@@ -343,7 +343,7 @@ Nenhum teste foi realizado contra sistemas de terceiros ou sem autorização.
 
 ---
 
-# 📁 Estrutura do Projeto
+<h1 id="estrutura-do-projeto">📁 Estrutura do Projeto</h1>
 
 ```text
 medusa-security-lab
@@ -356,7 +356,8 @@ medusa-security-lab
 ```
 
 ---
-# 👨‍💻 Sobre o Autor
+
+<h1 id="sobre-o-autor">👨‍💻 Sobre o Autor</h1>
 
 **Lucas Peloi**
 
@@ -369,7 +370,7 @@ Projeto desenvolvido durante a Formação em Cybersecurity da Digital Innovation
 
 ---
 
-# 📚 Referências
+<h1 id="referencias">📚 Referências</h1>
 
 - Kali Linux – https://www.kali.org/
 - Medusa – http://foofus.net/jmk/medusa/medusa.html
